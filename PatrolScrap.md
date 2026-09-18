@@ -1,1 +1,5 @@
-Welcome to the PatrolScrap wiki!
+# Home
+## PatrolScrap
+## Sobre el proyecto
+## Calendarización
+## Bibliografia + Referencias
