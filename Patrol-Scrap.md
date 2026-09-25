@@ -14,10 +14,19 @@ DAVE THE DIVER(MINTROCKET, 2023):
 Sinopsis oficial (Steam): DAVE THE DIVER es un juego casual de rol y aventuras para un solo jugador que incluye elementos de pesca y exploración del fondo marino durante el día y de gestión de un restaurante de sushi durante la noche. Ayuda a Dave y a sus extraños amigos a destapar los secretos de la misteriosa Fosa Azul.
 
 Aplicacion en el proyecto: Por un lado, las incursiones de recolección de recursos y saber gestionar el aire para no perder lo obtenido, en nuestro caso este sistema se vera reflejado en la gasolina. Po otro lado, saber gestionar estos recursos en la tienda para sacarles el mayor rendimiento posible. 
-<img width="420" height="220" alt="image" src="https://github.com/user-attachments/assets/bef6ecac-8ee9-474e-b5c2-4bbc5f652777" />
+
+<img width="420" height="220" alt="image" src="https://github.com/user-attachments/assets/ea1da108-c6f0-4485-aea1-09b46a161ded" />
+<img width="420" height="220" alt="image" src="https://github.com/user-attachments/assets/adb299d4-550d-4af2-9ecb-891f9f5de819" />
 
 
-○ Scope: Qué se quiere hacer y se quiere conseguir y (especialmente)
-qué no
-## Calendarización
-## Bibliografia + Referencias
+PAPER PLEASE(LUCAS POPE, 2013):
+
+Sinopsis oficial (Steam):¡Enhorabuena!Su nombre ha salido elegido en la lotería de trabajo.Preséntese inmediatamente ante el Ministerio de Admisiones, en el puesto fronterizo de Grestin.Se le proporcionará una vivienda de clase 8 en Grestin Oriental, en la cual podrá alojarse junto a su familia.Gloria a Arstotzka.
+
+Aplicacion en el proyecto: Se implementara una mecanica de dialogos parecida a la que aparece en este juego para negociar con los NPCs en la tienda. 
+
+<img width="420" height="220" alt="image" src="https://github.com/user-attachments/assets/46063d56-c686-4f7f-a810-7c067366320f" />
+<img width="420" height="220" alt="image" src="https://github.com/user-attachments/assets/4b943d6c-fde8-486c-b118-d195ca0ae298" />
+
+
+
