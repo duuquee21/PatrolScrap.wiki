@@ -9,7 +9,9 @@ El objetivo del proyecto es poder desarrollar un bucle jugable que no se vuelva 
  El origen de la idea llego gracias a una inquietud que tenia de programar una mecánica de conducción que fuese una mezcla de realismo con arcade y poder implementarlo en un juego que al final no se desarrolló. 
 ### Principales referencias 
 El bucle jugable del juego tiene dos referencias bastante claras.
-DAVE THE DIVER(MINTROCKET, 2023):Sinopsis oficial (Steam): DAVE THE DIVER es un juego casual de rol y aventuras para un solo jugador que incluye elementos de pesca y exploración del fondo marino durante el día y de gestión de un restaurante de sushi durante la noche. Ayuda a Dave y a sus extraños amigos a destapar los secretos de la misteriosa Fosa Azul.
+DAVE THE DIVER(MINTROCKET, 2023):
+
+Sinopsis oficial (Steam): DAVE THE DIVER es un juego casual de rol y aventuras para un solo jugador que incluye elementos de pesca y exploración del fondo marino durante el día y de gestión de un restaurante de sushi durante la noche. Ayuda a Dave y a sus extraños amigos a destapar los secretos de la misteriosa Fosa Azul.
 Aplicacion en el proyecto: El bucle jugable de las incursiones para conseguir recursos que luego gestionas en el restaurante, en este 
 
 
