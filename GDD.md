@@ -1,5 +1,5 @@
 ## Overview
-
+PatrolScrap es un videojuego que combina acción de combate vehicular y gestión de recursos. El jugador asume el rol de un superviviente que debe patrullar en su coche por las mañanas buscando materiales de chatarra y enfrentándose a saqueadores. Por las tardes, el ciclo de juego cambia a una fase de gestión donde el jugador regenta una casa de empeños para vender el botín obtenido mediante un sistema de regateo. El objetivo a largo plazo es acumular capital suficiente para costear el mantenimiento diario del vehículo (combustible) e instalar mejoras que alteren tanto su aspecto visual como sus capacidades mecánicas en la patrulla.
 ## Project Pillars
 
 **Conducción inmersiva y satisfactoria:**
