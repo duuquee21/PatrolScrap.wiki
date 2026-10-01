@@ -22,20 +22,57 @@ Riesgo: Que al conducir a alta velocidad por el desierto, el coche atraviese ele
 
 Solución: Cambiar el modo de Collision Detection del Rigidbody del coche a Continuous Dynamic en Unity, asegurando que el motor de físicas calcule las colisiones de forma anticipada.
 
-3. Guías de estilo  Nomenclatura: Clases y métodos en PascalCase (ej. GenerarDesierto). Variables privadas en camelCase con barra baja (ej. _chatarraAcumulada).   Condiciones: Uso obligatorio de llaves {} en todos los if, incluso en los de una sola línea, para evitar errores de lectura rápida.   Bucles: Priorizar el uso de foreach para repasar los objetos del inventario en la tienda o las piezas en el garaje.   Clases y Structs: Usaremos structs o ScriptableObjects para definir las estadísticas de los objetos que vendemos y las piezas del coche, y clases normales (MonoBehaviour) para los controladores y gestores.   
+## Guías de estilo
+Nomenclatura: Las clases y los métodos se escribirán usando mayusculas en las primeras letras de las palabras (ej. CalcularImpacto). Las variables privadasse escribiran con la primera palabra en minusculas y la siguiente en mayusculas con una barra baja al inicio (ej. _velocidadCoche).   
 
-4. Librerías externas(Paquetes adicionales para Unity)   Cinemachine: Para la cámara de seguimiento del coche durante las expediciones por el desierto.   DOTween: Para las animaciones de la interfaz en la fase de gestión (transiciones al regatear en la tienda, alertas de eventos de saqueadores, etc.).   Newtonsoft.Json: Para facilitar la lectura y escritura de los archivos de guardado del inventario y el progreso del jugador.
+Variables:  Para enseñar variables en el inspector de Unity y poder ajustarlas sin tocar el código, usaremos  [SerializeField] en lugar de declarar todo como público.   
 
-5. Organización de código (UML)(Estructura global de los scripts)   Tendremos un GameManager global que controle en qué estado del juego estamos (Exploración, Tienda, o Garaje).En la fase de acción, el ChunkManager se encargará de instanciar el desierto, y el VehicleController gestionará el input y las físicas del coche.En la fase de gestión, el EconomyManager controlará el sistema de regateo y el inventario, mientras que el GarageManager aplicará las mejoras al vehículo.
+Bucles (Loops): uso de for y foreach para recorrer arrays de jugadores o palas.   
 
-6. Política de ramas (git)(Reglas para el control de versiones individual)   Uso de Git Flow simplificado mediante GitKraken.Ramas principales: master (exclusiva para entregas estables) y develop (para juntar el trabajo diario).   Ramas de trabajo: Cada sistema grande se hará en una rama feature independiente (por ejemplo: feature/sistema-conduccion o feature/interfaz-tienda). Al terminar y comprobar que no hay errores, se hace merge a develop.   
+Clases y Structs: Usaremos clases heredadas de MonoBehaviour para los scripts principales del juego, y structs para agrupar bloques de datos simples que no necesitan ejecutar código, como las estadísticas numéricas de cada pala en la tienda. 
 
-7. Presupuesto de performance(Límites de rendimiento)   Framerate: Durante la fase de exploración en el desierto, el objetivo es mantener 60 FPS estables para que la conducción y el esquive de enemigos sean fluidos. En la tienda y el garaje no es tan crítico.   Memoria: Para que el desierto infinito no consuma toda la RAM, el ChunkManager destruirá o reciclará los bloques de mapa que vayan quedando lejos detrás del jugador (usando Object Pooling).
+## Librerias externas
 
-8. Método de entrega de builds(Cómo se compila y entrega el proyecto)   Se compilarán versiones ejecutables (.exe) para Windows en cada hito del calendario.Las builds se comprimirán en formato .zip y se subirán a Drive, nombradas con la versión y fecha correspondientes (ej. PatrolScrap_v0.5_Octubre.zip).
+Por determinar
 
-9. Versionado(Planificación de releases)   v0.1: Vehículo funcional (acelerar, frenar, girar) moviéndose por un terreno de pruebas plano.v0.5: Generación de chunks del desierto, recolección de chatarra y eventos básicos de enemigos.v1.0: Core loop completo integrado: salir al desierto, volver con botín, sistema de regateo en la tienda y mejoras en el garaje.   
+## Organización de código (UML)
+DIAGRAMA
+## Política de ramas (git)
 
-10. Plataforma y requisitos(Dónde se va a ejecutar)   Plataforma: PC (Windows).   Requisitos: Ordenador de gama media (Procesador i5, 8GB de RAM, gráfica dedicada compatible con DirectX 11) para poder cargar los bloques del desierto en tiempo real sin lag.   
+Aunque el proyecto se desarrolle de forma individual, se utilizara GitKraken para garantizar el control de versiones y evitar pérdidas de progreso.
 
-11. Elección de engine(Motor utilizado y justificación)   Se desarrollará en Unity (C#).   Unity es ideal por su sistema de físicas (WheelColliders para el coche), su facilidad para integrar interfaces de usuario complejas (necesarias para la parte de la tienda/garaje) y su versatilidad para crear el gameplay híbrido que mezcla conducción y gestión de inventario.  
+Ramas principales: El repositorio contará con una rama master  y una rama develop la rama principal donde se irá juntando el trabajo diario.   
+
+Ramas de trabajo: Para mantener el orden y aislar los errores, cada nueva mecánica grande se programará en una rama feature  que saldrá de develop. Una vez terminada y comprobado que compila en Unity, se hará un merge a develop.   
+
+Ramas de corrección: Si se detecta un bug crítico en una versión ya estable de master, se creará una rama hotfix directa desde master para arreglarlo.
+
+Commits: Los commits se realizarán de forma frecuente al terminar pequeñas tareas , acompañados de mensajes descriptivos, evitando acumular cambios en un solo commit.
+7. Presupuesto de performance
+
+   Framerate: Durante la fase de exploración en el desierto, el objetivo es mantener 60 FPS estables para que la conducción y el esquive de enemigos sean fluidos. En la tienda y el garaje no es tan crítico.  
+
+ Memoria: Para que el desierto infinito no consuma toda la RAM, el ChunkManager reciclará los bloques de mapa que vayan quedando lejos detrás del jugador.
+
+8. Método de entrega de builds
+
+Se compilarán versiones ejecutables (.exe) para Windows en cada milestone del calendario.
+
+
+9. Versionado(Planificación de releases)   
+
+v0.1: Vehículo funcional (acelerar, frenar, girar) moviéndose por un terreno de pruebas plano.
+
+v0.5: Generación de chunks del desierto, recolección de chatarra y eventos básicos de enemigos.
+
+v1.0: Core loop completo integrado: salir al desierto, volver con botín, sistema de regateo en la tienda y mejoras en el garaje.   
+
+10. Plataforma y requisitos
+
+ Plataforma: PC (Windows).   
+
+Requisitos: Ordenador de gama media (Procesador i5, 8GB de RAM, gráfica dedicada compatible con DirectX 11) para poder cargar los bloques del desierto en tiempo real sin lag.   
+
+11. Elección de engine(Motor utilizado y justificación)  
+
+ Se desarrollará en Unity (C#).
